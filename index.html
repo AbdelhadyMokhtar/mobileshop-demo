@@ -9,7 +9,7 @@
 <meta property="og:description" content="سعر الإصلاح قدامك قبل ما تسيب الموبايل: موديل + عطل = سعر ووقت.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B1418'/%3E%3Crect x='11' y='5' width='10' height='22' rx='2.5' fill='none' stroke='%2319D3A2' stroke-width='2'/%3E%3Cpath d='M14 23h4' stroke='%2319D3A2' stroke-width='2'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 <div class="demo-badge">نسخة تجريبية · الأسعار توضيحية</div>
@@ -86,6 +86,51 @@
       <div class="trust-item"><b>3 شهور</b><span>ضمان على القطعة</span></div>
       <div class="trust-item"><b>60 دقيقة</b><span>للإصلاح السريع</span></div>
       <div class="trust-item"><b>4.8/5</b><span>تقييم العملاء</span></div>
+    </div>
+  </section>
+
+  <section id="compare" class="sec sec-alt" aria-label="قبل وبعد">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">قبل / بعد</span>
+        <h2>اسحب وشوف الفرق</h2>
+        <p>شكل الشاشة المكسورة قبل الإصلاح وبعده. اسحب المقبض يمين وشمال.</p>
+      </div>
+      <div class="ba" id="ba" style="--p:52%">
+        <div class="ba-frame">
+          <svg viewBox="0 0 400 300" aria-hidden="true">
+            <defs><linearGradient id="scrA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E3A48"/><stop offset="1" stop-color="#0C1A22"/></linearGradient></defs>
+            <rect width="400" height="300" fill="#0B1418"/>
+            <rect x="128" y="24" width="144" height="252" rx="22" fill="#162834" stroke="#24404E" stroke-width="2"/>
+            <rect x="139" y="40" width="122" height="220" rx="12" fill="url(#scrA)"/>
+            <rect x="186" y="30" width="28" height="5" rx="2.5" fill="#24404E"/>
+            <path d="M168 150l22 22 44-46" fill="none" stroke="#19D3A2" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="160" y="196" width="80" height="6" rx="3" fill="#19D3A2" opacity=".45"/>
+            <rect x="172" y="212" width="56" height="6" rx="3" fill="#19D3A2" opacity=".3"/>
+          </svg>
+          <div class="ba-top"><svg viewBox="0 0 400 300" aria-hidden="true">
+            <defs><linearGradient id="scrB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22323A"/><stop offset="1" stop-color="#0D1A20"/></linearGradient></defs>
+            <rect width="400" height="300" fill="#0B1418"/>
+            <rect x="128" y="24" width="144" height="252" rx="22" fill="#162834" stroke="#24404E" stroke-width="2"/>
+            <rect x="139" y="40" width="122" height="220" rx="12" fill="url(#scrB)"/>
+            <rect x="186" y="30" width="28" height="5" rx="2.5" fill="#24404E"/>
+            <g stroke="#C9D6DC" stroke-width="2" fill="none" opacity=".9">
+              <path d="M200 150l-34-40 14-26-6-24"/>
+              <path d="M200 150l40-22 26 10"/>
+              <path d="M200 150l-18 44-30 14"/>
+              <path d="M200 150l30 34 6 40"/>
+              <path d="M200 150l-2 52 22 30"/>
+            </g>
+            <g fill="#C9D6DC" opacity=".5">
+              <circle cx="176" cy="120" r="2"/><circle cx="228" cy="132" r="2"/><circle cx="214" cy="196" r="2"/><circle cx="180" cy="200" r="2"/>
+            </g>
+          </svg></div>
+          <div class="ba-handle" aria-hidden="true"></div>
+          <span class="ba-tag ba-tag-l">قبل</span>
+          <span class="ba-tag ba-tag-r">بعد</span>
+          <input class="ba-range" id="baRange" type="range" min="0" max="100" value="52" aria-label="قارن قبل وبعد">
+        </div>
+      </div>
     </div>
   </section>
 
@@ -307,6 +352,6 @@
   <a class="mbar-btn mbar-main" href="#estimate">سعر الإصلاح</a>
 </div>
 
-<script src="app.js?v=3"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>
